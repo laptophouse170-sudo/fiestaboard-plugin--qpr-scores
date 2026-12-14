@@ -1,0 +1,16 @@
+{
+  "id": "qpr_scores",
+  "name": "QPR Scores",
+  "version": "1.0.0",
+  "description": "QPR's latest or live league score and next fixture",
+  "author": "Bob",
+  "settings_schema": {
+    "type": "object",
+    "properties": {
+      "api_key": {"type": "string", "title": "football-data.org API token"},
+      "refresh_seconds": {"type": "integer", "title": "Refresh (seconds)", "default": 120, "minimum": 60}
+    },
+    "required": ["api_key"]
+  },
+  "variables": {"simple": ["line_1", "line_2", "line_3", "next_game"]}
+}
